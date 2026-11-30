@@ -26,7 +26,7 @@ manifest:
       remote: dynamicdevices
       # Full SHA required: CI/shallow west update cannot resolve abbreviated refs.
       # Shared pin policy: https://github.com/DynamicDevices/mender-mcu/blob/main/PIN-POLICY.md
-      revision: 32a1f89ae0e320396644e4c37c05cca9b21e5364
+      revision: 7c0ada9ba1bf1b433fbb36e9489050f18539e821
       path: modules/mender-mcu
       import: true
     - name: improv-zephyr
