@@ -9,7 +9,7 @@ jobs:
     runs-on: [self-hosted, Linux]
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Workspace safety (CI mode)
         run: python3 scripts/check-workspace-safety.py --ci
@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
       - name: west pin drift gate
         run: |
           chmod +x scripts/check-west-pins.sh scripts/check-mender-mcu-pin.sh
@@ -30,7 +30,7 @@ jobs:
     runs-on: [self-hosted, Linux]
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Identity / v2 / production contracts
         run: python3 scripts/eink-contract-checks.py
